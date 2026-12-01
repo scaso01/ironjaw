@@ -1,5 +1,5 @@
 # CI and local builds use this exact toolchain. Dependabot proposes new releases monthly;
 # they merge themselves once CI passes.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
